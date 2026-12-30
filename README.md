@@ -32,7 +32,9 @@ Explore the full **Project Charter, Risk Matrix, Architecture Decisions, and Spr
 **[View Project Wiki on Notion](https://talented-castanet-4d1.notion.site/IT-Operations-Project-Risk-Intelligence-Platform-4448c8d7d22280a49fdcca4399fafc39?source=copy_link)**
 
 
+
 ![alt text](image.png)
+
 
 ## > 8-Week Roadmap (4 Sprints)
 
@@ -71,6 +73,17 @@ it-risk-intelligence-platform/
 ```
 
 __(Additional folders such as docker/, src/api/, src/data_pipeline/, src/ml_engine/, and bi_dashboards/ will be added progressively in Sprints 2–4.)__
+
+![alt text](image.png)
+
+
+## > Local Setup & Security Best Practices
+
+To prevent exposing credentials in version control, **no secrets or passwords are hardcoded** in `docker-compose.yml`. All sensitive variables are isolated in a local `.env` file excluded via `.gitignore`.
+
+1. Copy the environment template
+   ```bash
+        cp .env.example .env
 
 ![alt text](image.png)
 
